@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dragens Angreb</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Nunito:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="panel panel-hero">
+        <div>
+          <p class="eyebrow">HTML • CSS • JavaScript</p>
+          <h1>Dragens Angreb</h1>
+          <p class="intro">
+            Styr dragen, undvig sten fra katapulten, og brænd slottet ned.
+            Spillet bruger dit billede som sprite-sheet og klipper dragen,
+            slottet og katapulten ud direkte i browseren.
+          </p>
+        </div>
+
+        <div class="controls-card">
+          <p id="assetStatus" class="asset-status">
+            Indlæser billede fra projektmappen.
+          </p>
+          <p class="control-copy">
+            Flyv med <kbd>WASD</kbd> eller <kbd>piletaster</kbd>. Ret ilden med
+            musen eller <kbd>IJKL</kbd>. Skyd med <kbd>mellemrum</kbd> eller
+            klik. Hvert level har nye fjender.
+          </p>
+        </div>
+      </section>
+
+      <section class="panel panel-game">
+        <div class="hud">
+          <div class="hud-item">
+            <span>Drage</span>
+            <strong id="dragonHealth">5</strong>
+          </div>
+          <div class="hud-item">
+            <span>Level</span>
+            <strong id="levelValue">1</strong>
+          </div>
+          <div class="hud-item">
+            <span>Slotte</span>
+            <strong id="castleHealth">1</strong>
+          </div>
+          <div class="hud-item">
+            <span>Katapulter</span>
+            <strong id="catapultHealth">1</strong>
+          </div>
+          <div class="hud-item">
+            <span>Fjende-drager</span>
+            <strong id="enemyDragonHealth">0</strong>
+          </div>
+          <div class="hud-item hud-item-message">
+            <span>Status</span>
+            <strong id="gameMessage">Indlæser billede</strong>
+          </div>
+          <div class="hud-item hud-item-action">
+            <button id="fullscreenButton" type="button">Fullscreen</button>
+          </div>
+        </div>
+
+        <div class="canvas-frame">
+          <canvas id="gameCanvas" width="1280" height="720"></canvas>
+          <div class="overlay" id="startOverlay">
+            <div class="overlay-card">
+              <h2>Klar til kamp</h2>
+              <p>
+                Brug <kbd>WASD</kbd> eller <kbd>piletaster</kbd> til at flyve.
+                Ret med musen eller <kbd>IJKL</kbd>, og skyd med klik eller
+                <kbd>mellemrum</kbd>.
+              </p>
+              <div class="overlay-actions">
+                <button id="startButton" type="button">Start spil</button>
+                <button id="overlayFullscreenButton" type="button">
+                  Fullscreen
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel panel-footer">
+        <p>
+          Billedet bliver nu hentet direkte fra projektmappen, så spillet er
+          klar uden ekstra valg.
+        </p>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
